@@ -1,0 +1,23 @@
+body {
+            font-family: 'Inter', sans-serif;
+            print-color-adjust: exact;
+            -webkit-print-color-adjust: exact;
+        }
+
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+            
+
+            .no-print {
+                display: none;
+            }
+
+            .print-break-inside-avoid {
+                break-inside: avoid;
+            }
+            .print-page-break {
+                page-break-before: always;
+            }
+            
